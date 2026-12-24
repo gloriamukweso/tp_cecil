@@ -1,5 +1,5 @@
 ---
-title: "Portfolio - IR JULIE"
+title: "Portfolio - IR GLORIA MUKWESO"
 menu:
   main:
     weight: 10
@@ -7,10 +7,10 @@ menu:
 
 <div style="display: flex; gap: 2rem; align-items: center; margin-bottom: 3rem; flex-wrap: wrap;">
   <div style="flex: 1; min-width: 280px;">
-    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&auto=format&fit=crop&q=80" alt="IR JULIE" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);">
+    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&auto=format&fit=crop&q=80" alt="IR GLORIA MUKWESO" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);">
   </div>
   <div style="flex: 2; min-width: 300px;">
-    <h2>IR JULIE</h2>
+    <h2>IR GLORIA MUKWESO</h2>
     <p style="font-size: 1.1rem; color: #475569;">Ingénieure en Chef & Consultante Senior en Systèmes d'Information et Matériel Haute Performance.</p>
     <p>Spécialisée dans l'optimisation des parcs informatiques hétérogènes (**Apple macOS / iOS** et **Windows Enterprise**), l'architecture cloud et le pilotage de projets de transformation digitale à grande échelle.</p>
   </div>
@@ -40,6 +40,6 @@ menu:
 
 <div style="background: #f1f5f9; padding: 2rem; border-radius: 8px; margin-top: 3rem; text-align: center;">
   <h3>Envie de collaborer ?</h3>
-  <p>Contactez IR JULIE pour vos missions de conseil, audits ou pilotage de projets technologiques.</p>
-  <a href="mailto:contact@irjulie.com" class="btn">Prendre Contact &rarr;</a>
+  <p>Contactez IR GLORIA MUKWESO pour vos missions de conseil, audits ou pilotage de projets technologiques.</p>
+  <a href="mailto:contact@irgloria.com" class="btn">Prendre Contact &rarr;</a>
 </div>

@@ -27,7 +27,7 @@ jobs:
           php-version: "8.3"
 
       - name: Build Cecil website
-        run: php cecil.phar build --baseurl=https://heritierjunior.github.io/julie-cecil/ --clear-cache
+        run: php cecil.phar build --baseurl=https://gloriamukweso.github.io/tp_cecil/ --clear-cache
 
       - name: Add dedicated portfolio and boutique pages
         run: |

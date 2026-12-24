@@ -1,7 +1,7 @@
 ---
 title: "Accueil"
 date: 2026-11-25
-description: "Portfolio d'IR JULIE et Homestore Tech & Workspace."
+description: "Portfolio d'IR GLORIA MUKWESO et Homestore Tech & Workspace."
 ---
 
 <section class="intro-section">
@@ -9,7 +9,7 @@ description: "Portfolio d'IR JULIE et Homestore Tech & Workspace."
     <span class="eyebrow dark">Une expertise, deux solutions</span>
     <h2>Moins de friction. Plus de performance.</h2>
   </div>
-  <p>Du diagnostic à l'installation, IR JULIE accompagne les particuliers et les organisations dans leurs choix numériques. Homestore complète cette expertise avec du matériel fiable et des équipements de bureau soigneusement sélectionnés.</p>
+  <p>Du diagnostic à l'installation, IR GLORIA MUKWESO accompagne les particuliers et les organisations dans leurs choix numériques. Homestore complète cette expertise avec du matériel fiable et des équipements de bureau soigneusement sélectionnés.</p>
 </section>
 
 <div class="duo-grid">
@@ -17,7 +17,7 @@ description: "Portfolio d'IR JULIE et Homestore Tech & Workspace."
     <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&auto=format&fit=crop&q=85" alt="Conseil stratégique et travail collaboratif">
     <div class="feature-content">
       <span class="badge">Expertise</span>
-      <h3>Votre conseiller systèmes & infrastructure</h3>
+      <h3>Votre conseillère systèmes & infrastructure</h3>
       <p>Architecture hybride, cybersécurité, optimisation des parcs et pilotage de projets de transformation digitale.</p>
       <a href="{{ 'portfolio/' | url }}" class="text-link">Découvrir le portfolio <span>&rarr;</span></a>
     </div>
@@ -83,5 +83,5 @@ description: "Portfolio d'IR JULIE et Homestore Tech & Workspace."
     <span class="eyebrow">Un projet en tête ?</span>
     <h2>Construisons ensemble votre environnement idéal.</h2>
   </div>
-  <a href="mailto:contact@irjulie.com" class="btn btn-light">Prendre rendez-vous</a>
+  <a href="mailto:contact@irgloria.com" class="btn btn-light">Prendre rendez-vous</a>
 </section>
